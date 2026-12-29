@@ -1,0 +1,25 @@
+# MacOS: Instalar Podman y Ansible
+# Publicado en El Blog de Negu (2021-06-04): https://www.maquinasvirtuales.eu/macos-instalar-podman-y-ansible/
+# Tal y como salió en la entrada: puede haber quedado antiguo. Léelo y pruébalo antes en un equipo de pruebas.
+
+---
+- hosts: macos
+  tasks:
+  - name: Pull an image
+    containers.podman.podman_image:
+      name: httpd
+  - name: Copying file into home
+    copy:
+      src: /Users/elblogdenegu/Downloads/index.html
+      dest: /home
+  - name: Re-create a redis container
+    containers.podman.podman_container:
+      name: elblogdenegu
+      image: httpd
+      state: started
+      detach: true
+      exposed_ports:
+        - 80
+      ports:
+        - 8080:80
+      volumes: /home/:/usr/local/apache2/htdocs/

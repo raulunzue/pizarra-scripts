@@ -1,0 +1,15 @@
+# Curso Ansible: Playbooks conceptos básicos
+# Publicado en El Blog de Negu (2024-07-08): https://www.maquinasvirtuales.eu/curso-ansible-playbooks-conceptos-basicos/
+# Tal y como salió en la entrada: puede haber quedado antiguo. Léelo y pruébalo antes en un equipo de pruebas.
+
+---
+- name: Instalación de paquete con variables
+  hosts: all
+  vars:
+    paquete: nginx
+  tasks:
+    - name: Instalar paquete
+      apt:
+        name: "{{ paquete }}"
+        state: present
+      become: yes

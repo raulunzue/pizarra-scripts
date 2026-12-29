@@ -1,0 +1,9 @@
+# Instalar Kubernetes en Windows 10
+# Publicado en El Blog de Negu (2023-03-25): https://www.maquinasvirtuales.eu/instalar-kubernetes-en-windows-10/
+# Tal y como salió en la entrada: puede haber quedado antiguo. Léelo y pruébalo antes en un equipo de pruebas.
+
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: negu-user
+  namespace: kubernetes-dashboard

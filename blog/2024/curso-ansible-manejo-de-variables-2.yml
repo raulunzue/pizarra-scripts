@@ -1,0 +1,13 @@
+# Curso Ansible: Manejo de Variables
+# Publicado en El Blog de Negu (2024-07-08): https://www.maquinasvirtuales.eu/curso-ansible-manejo-de-variables/
+# Tal y como salió en la entrada: puede haber quedado antiguo. Léelo y pruébalo antes en un equipo de pruebas.
+
+---
+- name: Playbook con variables cifradas
+  hosts: all
+  vars_files:
+    - secret_vars.yml
+  tasks:
+    - name: Mostrar valor de la variable secreta
+      debug:
+        msg: "El valor de la variable secreta es {{ secret_value }}"

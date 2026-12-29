@@ -1,0 +1,9 @@
+# Curso Ansible: definición y uso de Roles
+# Publicado en El Blog de Negu (2024-07-08): https://www.maquinasvirtuales.eu/curso-ansible-definicion-y-uso-de-roles/
+# Tal y como salió en la entrada: puede haber quedado antiguo. Léelo y pruébalo antes en un equipo de pruebas.
+
+---
+- name: Configurar servidores web
+  hosts: webservers
+  roles:
+    - webserver

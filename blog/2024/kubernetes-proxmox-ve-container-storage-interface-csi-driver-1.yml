@@ -1,0 +1,17 @@
+# Kubernetes: Proxmox VE Container Storage Interface (CSI) Driver
+# Publicado en El Blog de Negu (2024-07-26): https://www.maquinasvirtuales.eu/kubernetes-proxmox-ve-container-storage-interface-csi-driver/
+# Tal y como salió en la entrada: puede haber quedado antiguo. Léelo y pruébalo antes en un equipo de pruebas.
+
+apiVersion: storage.k8s.io/v1
+kind: StorageClass
+metadata:
+  name: proxmox-data-xfs
+parameters:
+  csi.storage.k8s.io/fstype: xfs|ext4
+  storage: data
+  cache: directsync|none|writeback|writethrough
+  ssd: "true|false"
+provisioner: csi.proxmox.sinextra.dev
+allowVolumeExpansion: true
+reclaimPolicy: Delete
+volumeBindingMode: WaitForFirstConsumer

@@ -1,0 +1,21 @@
+# Kubernetes: Qué son los InitContainers
+# Publicado en El Blog de Negu (2024-09-04): https://www.maquinasvirtuales.eu/kubernetes-que-son-los-initcontainers/
+# Tal y como salió en la entrada: puede haber quedado antiguo. Léelo y pruébalo antes en un equipo de pruebas.
+
+apiVersion: v1
+kind: Pod
+metadata:
+  name: example-pod
+spec:
+  initContainers:
+  - name: init-myservice
+    image: busybox
+    command: ['sh', '-c', 'until nc -z -v -w30 mysql 3306; do echo "Waiting for MySQL"; sleep 5; done']
+  containers:
+  - name: myapp-container
+    image: myapp-image
+    ports:
+    - containerPort: 8080
+    env:
+    - name: DATABASE_HOST
+      value: mysql

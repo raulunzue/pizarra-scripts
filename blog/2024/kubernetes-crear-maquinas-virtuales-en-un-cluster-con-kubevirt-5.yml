@@ -1,0 +1,25 @@
+# Kubernetes: Crear máquinas virtuales en un clúster con KubeVirt
+# Publicado en El Blog de Negu (2024-04-27): https://www.maquinasvirtuales.eu/kubernetes-crear-maquinas-virtuales-en-un-cluster-con-kubevirt/
+# Tal y como salió en la entrada: puede haber quedado antiguo. Léelo y pruébalo antes en un equipo de pruebas.
+
+apiVersion: kubevirt.io/v1
+kind: VirtualMachine
+metadata:
+  name: mi-vm
+spec:
+  running: true
+  template:
+    spec:
+      domain:
+        devices:
+          disks:
+            - name: disk0
+              disk:
+                bus: virtio
+        resources:
+          requests:
+            memory: 1Gi
+      volumes:
+        - name: disk0
+          persistentVolumeClaim:
+            claimName: vm-disk-import

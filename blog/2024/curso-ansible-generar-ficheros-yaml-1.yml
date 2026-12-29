@@ -1,0 +1,12 @@
+# Curso Ansible: Generar ficheros YAML
+# Publicado en El Blog de Negu (2024-07-10): https://www.maquinasvirtuales.eu/curso-ansible-generar-ficheros-yaml/
+# Tal y como salió en la entrada: puede haber quedado antiguo. Léelo y pruébalo antes en un equipo de pruebas.
+
+---
+- name: Ejemplo de Playbook
+  hosts: localhost
+  tasks:
+    - name: Crear un fichero
+      file:
+        path: /tmp/archivo.txt
+        state: touch

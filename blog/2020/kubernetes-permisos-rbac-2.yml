@@ -1,0 +1,19 @@
+# Hardening Kubernetes: Permisos (RBAC)
+# Publicado en El Blog de Negu (2020-07-05): https://www.maquinasvirtuales.eu/kubernetes-permisos-rbac/
+# Tal y como salió en la entrada: puede haber quedado antiguo. Léelo y pruébalo antes en un equipo de pruebas.
+
+kind: ClusterRole
+
+apiVersion: rbac.authorization.k8s.io/v1
+
+metadata:
+
+   name: example-clusterrole
+
+rules:
+
+- apiGroups: [""]
+
+  resources: ["pods"]
+
+  verbs: ["get", "watch", "list"]

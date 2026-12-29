@@ -1,0 +1,26 @@
+# Kubernetes: Servicios ClusterIP, Ingress, NodePort y LoadBalancer
+# Publicado en El Blog de Negu (2020-05-23): https://www.maquinasvirtuales.eu/kubernetes-servicios-clusterip-ingress-nodeport-y-loadbalancer/
+# Tal y como salió en la entrada: puede haber quedado antiguo. Léelo y pruébalo antes en un equipo de pruebas.
+
+apiVersion: extensions/v1beta1
+kind: Ingress
+metadata:
+  name: ebdn-ingress
+spec:
+  backend:
+    serviceName: ebdn
+    servicePort: 8082
+  rules:
+  - host: www.maquinasvirtuales.eu
+    http:
+      paths:
+      - backend:
+          serviceName: negu
+          servicePort: 8082
+  - host: cloudconsulting.es
+    http:
+      paths:
+      - path: /*
+        backend:
+          serviceName: cloud
+          servicePort: 8082

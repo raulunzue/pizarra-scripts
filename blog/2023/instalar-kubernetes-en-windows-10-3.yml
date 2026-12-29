@@ -1,0 +1,25 @@
+# Instalar Kubernetes en Windows 10
+# Publicado en El Blog de Negu (2023-03-25): https://www.maquinasvirtuales.eu/instalar-kubernetes-en-windows-10/
+# Tal y como salió en la entrada: puede haber quedado antiguo. Léelo y pruébalo antes en un equipo de pruebas.
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: nginx-deployment-elblogdenegu
+  labels:
+    app: nginx
+spec:
+  replicas: 6
+  selector:
+    matchLabels:
+      app: nginx
+  template:
+    metadata:
+      labels:
+        app: nginx
+    spec:
+      containers:
+        - name: nginx
+          image: nginx:latest
+          ports:
+            - containerPort: 8080

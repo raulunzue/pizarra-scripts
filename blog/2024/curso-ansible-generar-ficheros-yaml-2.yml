@@ -1,0 +1,36 @@
+# Curso Ansible: Generar ficheros YAML
+# Publicado en El Blog de Negu (2024-07-10): https://www.maquinasvirtuales.eu/curso-ansible-generar-ficheros-yaml/
+# Tal y como salió en la entrada: puede haber quedado antiguo. Léelo y pruébalo antes en un equipo de pruebas.
+
+---
+- name: Despliegue de Aplicación Web
+  hosts: webservers
+  become: yes
+
+  vars:
+    http_port: 80
+    max_clients: 200
+
+  tasks:
+    - name: Instalar Apache
+      apt:
+        name: apache2
+        state: present
+      when: ansible_os_family == "Debian"
+      notify: Reiniciar Apache
+
+    - name: Crear directorio para la aplicación
+      file:
+        path: /var/www/myapp
+        state: directory
+
+    - name: Subir archivo de configuración
+      template:
+        src: templates/httpd.conf.j2
+        dest: /etc/apache2/sites-available/000-default.conf
+
+  handlers:
+    - name: Reiniciar Apache
+      service:
+        name: apache2
+        state: restarted

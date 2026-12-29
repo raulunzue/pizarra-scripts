@@ -1,0 +1,17 @@
+# Curso Ansible: Despliegue de aplicaciones en contenedores con Ansible
+# Publicado en El Blog de Negu (2024-07-09): https://www.maquinasvirtuales.eu/curso-ansible-despliegue-de-aplicaciones-en-contenedores-con-ansible/
+# Tal y como salió en la entrada: puede haber quedado antiguo. Léelo y pruébalo antes en un equipo de pruebas.
+
+---
+- hosts: all
+  become: yes
+  tasks:
+    - name: Ejecutar contenedor de la aplicación web
+      docker_container:
+        name: myapp
+        image: myapp:latest
+        state: started
+        ports:
+          - "80:80"
+        env:
+          DATABASE_URL: "postgres://user:password@db/mydatabase"

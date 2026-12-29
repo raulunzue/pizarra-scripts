@@ -1,0 +1,16 @@
+# Kubernetes: Instalar balanceador MetalLB
+# Publicado en El Blog de Negu (2024-09-22): https://www.maquinasvirtuales.eu/kubernetes-instalar-balanceador-metallb/
+# Tal y como salió en la entrada: puede haber quedado antiguo. Léelo y pruébalo antes en un equipo de pruebas.
+
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  namespace: metallb-system
+  name: config
+data:
+  config: |
+    address-pools:
+    - name: default
+      protocol: layer2
+      addresses:
+      - 192.168.1.240-192.168.1.250

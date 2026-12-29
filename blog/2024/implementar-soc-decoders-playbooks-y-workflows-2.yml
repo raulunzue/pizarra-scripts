@@ -1,0 +1,48 @@
+# Implementar SOC: Decoders, Playbooks y Workflows
+# Publicado en El Blog de Negu (2024-05-16): https://www.maquinasvirtuales.eu/implementar-soc-decoders-playbooks-y-workflows/
+# Tal y como salió en la entrada: puede haber quedado antiguo. Léelo y pruébalo antes en un equipo de pruebas.
+
+---
+- name: Bloquear IP en OPNsense
+  hosts: opnsense
+  become: true
+  tasks:
+    - name: Bloquear acceso a IP específica
+      uri:
+        url: "https://{{ inventory_hostname }}/api/firewall/filter/addRule"
+        method: POST
+        user: "{{ opnsense_user }}"
+        password: "{{ opnsense_password }}"
+        body_format: json
+        validate_certs: no
+        body: 
+          rule: 
+            action: block
+            interface: wan
+            direction: in
+            ipprotocol: inet
+            protocol: tcp
+            src: "any"
+            dst: "{{ ip_to_block }}"
+            dst_port: "any"
+            description: "Bloqueo automático de IP sospechosa"
+      register: response
+
+    - name: Aplicar cambios de configuración
+      uri:
+        url: "https://{{ inventory_hostname }}/api/firewall/filter/apply"
+        method: POST
+        user: "{{ opnsense_user }}"
+        password: "{{ opnsense_password }}"
+        validate_certs: no
+      when: response.status == 200
+
+    - name: Enviar notificación a administradores
+      mail:
+        host: smtp.example.com
+        port: 587
+        username: "{{ smtp_user }}"
+        password: "{{ smtp_password }}"
+        to: Admin <admin@example.com>
+        subject: 'IP bloqueada automáticamente en OPNsense'
+        body: 'La IP {{ ip_to_block }} ha sido bloqueada automáticamente debido a actividad sospechosa.'

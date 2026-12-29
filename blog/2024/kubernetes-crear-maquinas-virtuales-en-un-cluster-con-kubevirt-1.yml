@@ -1,0 +1,19 @@
+# Kubernetes: Crear máquinas virtuales en un clúster con KubeVirt
+# Publicado en El Blog de Negu (2024-04-27): https://www.maquinasvirtuales.eu/kubernetes-crear-maquinas-virtuales-en-un-cluster-con-kubevirt/
+# Tal y como salió en la entrada: puede haber quedado antiguo. Léelo y pruébalo antes en un equipo de pruebas.
+
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: vm-disk-import
+  labels:
+    app: containerized-data-importer
+annotations:
+  cdi.kubevirt.io/storage.import.endpoint: "http://download.cirros-cloud.net/0.5.2/cirros-0.5.2-x86_64-disk.img"
+spec:
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: 10Gi
+  storageClassName: "<your-storage-class>"

@@ -1,0 +1,27 @@
+# Kubernetes: Qué son los InitContainers
+# Publicado en El Blog de Negu (2024-09-04): https://www.maquinasvirtuales.eu/kubernetes-que-son-los-initcontainers/
+# Tal y como salió en la entrada: puede haber quedado antiguo. Léelo y pruébalo antes en un equipo de pruebas.
+
+apiVersion: v1
+kind: Pod
+metadata:
+  name: init-container-example
+spec:
+  volumes:
+  - name: config-volume
+    emptyDir: {}
+  initContainers:
+  - name: init-copy-config
+    image: busybox
+    command: ['sh', '-c', 'cp /config/myconfig.conf /config-volume/']
+    volumeMounts:
+    - name: config-volume
+      mountPath: /config-volume
+    - name: config
+      mountPath: /config
+  containers:
+  - name: main-app
+    image: myapp-image
+    volumeMounts:
+    - name: config-volume
+      mountPath: /app/config

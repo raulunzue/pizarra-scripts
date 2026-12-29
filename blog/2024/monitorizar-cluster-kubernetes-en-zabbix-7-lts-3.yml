@@ -1,0 +1,17 @@
+# Monitorizar cluster Kubernetes en Zabbix 7 LTS
+# Publicado en El Blog de Negu (2024-06-10): https://www.maquinasvirtuales.eu/monitorizar-cluster-kubernetes-en-zabbix-7-lts/
+# Tal y como salió en la entrada: puede haber quedado antiguo. Léelo y pruébalo antes en un equipo de pruebas.
+
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: zabbix-role-binding
+  namespace: default
+subjects:
+- kind: ServiceAccount
+  name: zabbix
+  namespace: default
+roleRef:
+  kind: Role
+  name: zabbix-role
+  apiGroup: rbac.authorization.k8s.io
