@@ -1,0 +1,13 @@
+# Seguridad de contenedores: que tu caja no sea un coladero
+# Entrada: https://www.maquinasvirtuales.eu/pizarra/virtualizacion/28-seguridad-de-contenedores.html
+# Ejemplo didáctico: léelo y adáptalo antes de usarlo, y solo en equipos que administres.
+
+# Ejemplo de límites en docker-compose.yml
+services:
+  web:
+    image: nginx:alpine
+    deploy:
+      resources:
+        limits:
+          cpus: '0.50'
+          memory: 512M

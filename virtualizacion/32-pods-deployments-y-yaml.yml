@@ -1,0 +1,25 @@
+# Pods, Deployments y YAML: describir lo que quieres
+# Entrada: https://www.maquinasvirtuales.eu/pizarra/virtualizacion/32-pods-deployments-y-yaml.html
+# Ejemplo didáctico: léelo y adáptalo antes de usarlo, y solo en equipos que administres.
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mi-app
+  labels:
+    app: web
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: web
+  template:
+    metadata:
+      labels:
+        app: web
+    spec:
+      containers:
+      - name: nginx
+        image: nginx:1.25
+        ports:
+        - containerPort: 80

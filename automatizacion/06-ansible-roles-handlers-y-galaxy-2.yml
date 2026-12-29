@@ -1,0 +1,18 @@
+# Ansible: roles, handlers y Ansible Galaxy
+# Entrada: https://www.maquinasvirtuales.eu/pizarra/automatizacion/06-ansible-roles-handlers-y-galaxy.html
+# Ejemplo didáctico: léelo y adáptalo antes de usarlo, y solo en equipos que administres.
+
+- hosts: localhost
+  connection: local
+  gather_facts: false
+  tasks:
+    - name: Escribir un fichero de configuración de prueba
+      ansible.builtin.copy:
+        dest: /tmp/practica.conf
+        content: "puerto = 8080
+"
+      notify: Avisar del cambio
+  handlers:
+    - name: Avisar del cambio
+      ansible.builtin.debug:
+        msg: "La configuración ha cambiado: aquí reiniciaríamos el servicio"

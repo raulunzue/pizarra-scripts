@@ -1,0 +1,16 @@
+# Ansible: inventarios y playbooks
+# Entrada: https://www.maquinasvirtuales.eu/pizarra/automatizacion/04-ansible-inventarios-y-playbooks.html
+# Ejemplo didáctico: léelo y adáptalo antes de usarlo, y solo en equipos que administres.
+
+all:
+  children:
+    webservers:
+      hosts:
+        web01:
+          ansible_host: 192.168.1.10
+        web02:
+          ansible_host: 192.168.1.11
+    dbservers:
+      hosts:
+        db01:
+          ansible_host: 192.168.1.20

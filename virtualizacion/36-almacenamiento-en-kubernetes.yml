@@ -1,0 +1,16 @@
+# Almacenamiento en Kubernetes: volúmenes persistentes y CSI
+# Entrada: https://www.maquinasvirtuales.eu/pizarra/virtualizacion/36-almacenamiento-en-kubernetes.html
+# Ejemplo didáctico: léelo y adáptalo antes de usarlo, y solo en equipos que administres.
+
+# Ejemplo de un PVC sencillo
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: mi-peticion-disco
+spec:
+  accessModes:
+    - ReadWriteOnce # Solo un nodo a la vez
+  resources:
+    requests:
+      storage: 10Gi # Pedimos 10 Gigas
+  storageClassName: standard # Usamos la clase predefinida

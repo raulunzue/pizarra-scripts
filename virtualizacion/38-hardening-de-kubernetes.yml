@@ -1,0 +1,25 @@
+# Hardening de Kubernetes: límites, seguridad y buenas prácticas
+# Entrada: https://www.maquinasvirtuales.eu/pizarra/virtualizacion/38-hardening-de-kubernetes.html
+# Ejemplo didáctico: léelo y adáptalo antes de usarlo, y solo en equipos que administres.
+
+apiVersion: v1
+kind: Pod
+metadata:
+  name: prueba-seguridad
+spec:
+  securityContext:
+    runAsNonRoot: true
+    runAsUser: 1000
+  containers:
+  - name: busybox
+    image: busybox
+    command: ["sh", "-c", "echo 'hola' > /test.txt && sleep 3600"]
+    securityContext:
+      readOnlyRootFilesystem: true
+    resources:
+      limits:
+        cpu: "200m"
+        memory: "128Mi"
+      requests:
+        cpu: "100m"
+        memory: "64Mi"

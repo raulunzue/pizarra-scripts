@@ -1,0 +1,19 @@
+# Ansible: inventarios y playbooks
+# Entrada: https://www.maquinasvirtuales.eu/pizarra/automatizacion/04-ansible-inventarios-y-playbooks.html
+# Ejemplo didáctico: léelo y adáptalo antes de usarlo, y solo en equipos que administres.
+
+---
+- name: Configurar servidores web
+  hosts: webservers
+  become: yes # Ejecuta con privilegios de sudo
+  tasks:
+    - name: Instalar nginx
+      ansible.builtin.apt: # Módulo para gestionar paquetes en Debian/Ubuntu
+        name: nginx
+        state: present # Asegura que el paquete esté instalado (idempotencia)
+
+    - name: Asegurar que nginx esté corriendo
+      ansible.builtin.service: # Módulo para gestionar servicios
+        name: nginx
+        state: started
+        enabled: true # y que arranque con el sistema

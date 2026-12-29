@@ -1,0 +1,21 @@
+# Docker Compose: una aplicación de varios contenedores en un fichero
+# Entrada: https://www.maquinasvirtuales.eu/pizarra/virtualizacion/24-docker-compose.html
+# Ejemplo didáctico: léelo y adáptalo antes de usarlo, y solo en equipos que administres.
+
+services:
+  db:
+    image: postgres:15
+    environment:
+      POSTGRES_PASSWORD: ${DB_PASSWORD} # Usamos una variable de entorno
+    volumes:
+      - db_data:/var/lib/postgresql/data
+
+  adminer:            # interfaz web para la base de datos
+    image: adminer
+    ports:
+      - "8080:8080"
+    depends_on:
+      - db
+
+volumes:
+  db_data:

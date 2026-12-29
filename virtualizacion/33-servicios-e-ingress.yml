@@ -1,0 +1,27 @@
+# Servicios e Ingress: cómo se llega a tus aplicaciones
+# Entrada: https://www.maquinasvirtuales.eu/pizarra/virtualizacion/33-servicios-e-ingress.html
+# Ejemplo didáctico: léelo y adáptalo antes de usarlo, y solo en equipos que administres.
+
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: mi-ingress
+spec:
+  ingressClassName: nginx   # qué controlador debe atender estas reglas
+  rules:
+  - http:
+      paths:
+      - path: /api
+        pathType: Prefix
+        backend:
+          service:
+            name: api-service
+            port:
+              number: 80
+      - path: /web
+        pathType: Prefix
+        backend:
+          service:
+            name: web-service
+            port:
+              number: 80

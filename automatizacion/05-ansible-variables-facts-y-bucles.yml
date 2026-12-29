@@ -1,0 +1,20 @@
+# Ansible: variables, facts, condicionales y bucles
+# Entrada: https://www.maquinasvirtuales.eu/pizarra/automatizacion/05-ansible-variables-facts-y-bucles.html
+# Ejemplo didáctico: léelo y adáptalo antes de usarlo, y solo en equipos que administres.
+
+- hosts: localhost
+  connection: local
+  gather_facts: true
+  vars:
+    carpetas: [proyecto-a, proyecto-b, proyecto-c]
+  tasks:
+    - name: Crear una carpeta por proyecto
+      ansible.builtin.file:
+        path: "/tmp/practica/{{ item }}"
+        state: directory
+      loop: "{{ carpetas }}"
+
+    - name: Solo en Debian o Ubuntu
+      ansible.builtin.debug:
+        msg: "Este equipo es {{ ansible_facts['distribution'] }} con {{ ansible_facts['processor_vcpus'] }} vCPU"
+      when: ansible_facts['os_family'] == "Debian"

@@ -1,0 +1,12 @@
+<!--
+  Playbooks, decoders y workflows: que el SOC no improvise
+  Entrada: https://www.maquinasvirtuales.eu/pizarra/ciberseguridad/30-playbooks-y-workflows-del-soc.html
+  Ejemplo didáctico: léelo y adáptalo antes de usarlo, y solo en equipos que administres.
+-->
+<group name="local,">
+  <rule id="100100" level="12">
+    <if_group>authentication_failed</if_group>
+    <user>^admin$|^administrador$</user>
+    <description>Fallo de autenticación de una cuenta administradora</description>
+  </rule>
+</group>

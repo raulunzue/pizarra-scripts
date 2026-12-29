@@ -1,0 +1,16 @@
+# Monitorizar el propio SOC: Prometheus, Alertmanager, Grafana y Loki
+# Entrada: https://www.maquinasvirtuales.eu/pizarra/ciberseguridad/32-monitorizar-el-soc.html
+# Ejemplo didáctico: léelo y adáptalo antes de usarlo, y solo en equipos que administres.
+
+groups:
+- name: soc
+  rules:
+  - alert: ServidorSOCCaido
+    expr: up{job="soc-servidores"} == 0
+    for: 5m
+    labels: {severity: critical}
+    annotations: {summary: "{{ $labels.instance }} no responde desde hace 5 minutos"}
+  - alert: SinEventosNuevos
+    expr: increase(eventos_recibidos_total[15m]) == 0   # métrica de ejemplo: usa la que exponga tu SIEM
+    for: 15m
+    labels: {severity: warning}
