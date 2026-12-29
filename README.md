@@ -4,8 +4,9 @@ Scripts de las entradas y vídeos de [La Pizarra de Negu](https://elblogdenegu.c
 
 | Script | Para qué sirve |
 |---|---|
-| [`blog/`](blog/README.md) | Scripts publicados en El Blog de Negu, ordenados por año. |
 | [`soporte-windows/Revisar-Equipo.ps1`](soporte-windows/Revisar-Equipo.ps1) | Primer diagnóstico remoto de un PC cuando «no imprime»: cola de impresión, impresoras, disco y días sin reiniciar. |
+
+Los scripts del blog están en [elblogdenegu](https://github.com/raulunzue/elblogdenegu).
 
 ## Revisar-Equipo.ps1
 
