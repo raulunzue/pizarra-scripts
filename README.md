@@ -82,6 +82,7 @@ Probado entre un controlador de dominio y un Windows 11 24H2 de laboratorio.
 - [Redes en Kubernetes y políticas de red](https://www.maquinasvirtuales.eu/pizarra/virtualizacion/35-redes-y-politicas-de-red.html): [`35-redes-y-politicas-de-red.yml`](virtualizacion/35-redes-y-politicas-de-red.yml)
 - [Almacenamiento en Kubernetes: volúmenes persistentes y CSI](https://www.maquinasvirtuales.eu/pizarra/virtualizacion/36-almacenamiento-en-kubernetes.html): [`36-almacenamiento-en-kubernetes.yml`](virtualizacion/36-almacenamiento-en-kubernetes.yml)
 - [Hardening de Kubernetes: límites, seguridad y buenas prácticas](https://www.maquinasvirtuales.eu/pizarra/virtualizacion/38-hardening-de-kubernetes.html): [`38-hardening-de-kubernetes.yml`](virtualizacion/38-hardening-de-kubernetes.yml)
+- [Mapeo de recursos en Proxmox: ponle nombre a tu gráfica y a tus carpetas](https://www.maquinasvirtuales.eu/pizarra/virtualizacion/48-mapeo-de-recursos-y-directorios-en-proxmox.html): [`48-mapeo-de-recursos-y-directorios-en-proxmox.sh`](virtualizacion/48-mapeo-de-recursos-y-directorios-en-proxmox.sh)
 
 ### Windows
 
@@ -93,6 +94,7 @@ Probado entre un controlador de dominio y un Windows 11 24H2 de laboratorio.
 - [Seguridad de Active Directory: proteger las llaves del reino](https://www.maquinasvirtuales.eu/pizarra/windows/17-seguridad-de-active-directory.html): [`17-seguridad-de-active-directory.ps1`](windows/17-seguridad-de-active-directory.ps1)
 - [Integrar Linux y otros sistemas con Active Directory](https://www.maquinasvirtuales.eu/pizarra/windows/19-integrar-linux-y-otros-sistemas-con-ad.html): [`19-integrar-linux-y-otros-sistemas-con-ad.sh`](windows/19-integrar-linux-y-otros-sistemas-con-ad.sh)
 - [PowerShell para soporte técnico: diez comandos y tres scripts para el inventario de un PC](https://www.maquinasvirtuales.eu/pizarra/windows/21-powershell-para-soporte-tecnico.html): [`21-powershell-para-soporte-tecnico.ps1`](windows/21-powershell-para-soporte-tecnico.ps1)
+- [La impresora no imprime: cómo arreglarlo en remoto con PowerShell](https://www.maquinasvirtuales.eu/pizarra/windows/25-la-impresora-no-imprime-en-remoto.html): [`25-la-impresora-no-imprime-en-remoto.ps1`](windows/25-la-impresora-no-imprime-en-remoto.ps1)
 
 ## Licencia
 
