@@ -56,6 +56,7 @@ Probado entre un controlador de dominio y un Windows 11 24H2 de laboratorio.
 ### Linux
 
 - [Redes en Linux: ip, ss y compañía](https://www.maquinasvirtuales.eu/pizarra/linux/07-redes-en-linux.html): [`07-redes-en-linux.sh`](linux/07-redes-en-linux.sh)
+- [Acabas de instalar Ubuntu: lo primero que hay que hacer](https://www.maquinasvirtuales.eu/pizarra/linux/12-despues-de-instalar-ubuntu.html): [`12-despues-de-instalar-ubuntu.sh`](linux/12-despues-de-instalar-ubuntu.sh)
 
 ### Redes
 
