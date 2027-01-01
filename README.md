@@ -63,6 +63,9 @@ Probado entre un controlador de dominio y un Windows 11 24H2 de laboratorio.
 - [TCP, UDP y puertos: cartas certificadas y postales](https://www.maquinasvirtuales.eu/pizarra/redes/05-tcp-udp-y-puertos.html): [`05-tcp-udp-y-puertos.sh`](redes/05-tcp-udp-y-puertos.sh)
 - [Switch, router y direcciones MAC: quién reparte qué](https://www.maquinasvirtuales.eu/pizarra/redes/06-switches-routers-y-mac.html): [`06-switches-routers-y-mac.sh`](redes/06-switches-routers-y-mac.sh)
 - [VPN: un túnel privado por una red que no es tuya](https://www.maquinasvirtuales.eu/pizarra/redes/10-vpn.html): [`10-vpn.sh`](redes/10-vpn.sh)
+- [MikroTik sin router: instala RouterOS en Proxmox o VirtualBox](https://www.maquinasvirtuales.eu/pizarra/redes/16-mikrotik-en-proxmox.html): [`16-mikrotik-en-proxmox-1.sh`](redes/16-mikrotik-en-proxmox-1.sh) · [`16-mikrotik-en-proxmox-2.sh`](redes/16-mikrotik-en-proxmox-2.sh)
+- [Asegurar un MikroTik: los primeros 10 minutos](https://www.maquinasvirtuales.eu/pizarra/redes/17-mikrotik-asegurar-router.html): [`17-mikrotik-asegurar-router.sh`](redes/17-mikrotik-asegurar-router.sh)
+- [¿Han entrado en tu MikroTik? Qué revisar](https://www.maquinasvirtuales.eu/pizarra/redes/18-mikrotik-comprobar-intrusion.html): [`18-mikrotik-comprobar-intrusion.sh`](redes/18-mikrotik-comprobar-intrusion.sh)
 
 ### Virtualizacion
 
@@ -94,6 +97,8 @@ Probado entre un controlador de dominio y un Windows 11 24H2 de laboratorio.
 - [Seguridad de Active Directory: proteger las llaves del reino](https://www.maquinasvirtuales.eu/pizarra/windows/17-seguridad-de-active-directory.html): [`17-seguridad-de-active-directory.ps1`](windows/17-seguridad-de-active-directory.ps1)
 - [Integrar Linux y otros sistemas con Active Directory](https://www.maquinasvirtuales.eu/pizarra/windows/19-integrar-linux-y-otros-sistemas-con-ad.html): [`19-integrar-linux-y-otros-sistemas-con-ad.sh`](windows/19-integrar-linux-y-otros-sistemas-con-ad.sh)
 - [PowerShell para soporte técnico: diez comandos y tres scripts para el inventario de un PC](https://www.maquinasvirtuales.eu/pizarra/windows/21-powershell-para-soporte-tecnico.html): [`21-powershell-para-soporte-tecnico.ps1`](windows/21-powershell-para-soporte-tecnico.ps1)
+- [Pregúntale a tu PC con PowerShell: número de serie, versión, discos y licencia](https://www.maquinasvirtuales.eu/pizarra/windows/22-preguntale-a-tu-pc-con-powershell.html): [`22-preguntale-a-tu-pc-con-powershell.ps1`](windows/22-preguntale-a-tu-pc-con-powershell.ps1)
+- [WinRM desde cero: administra otro PC con PowerShell y ciérralo después](https://www.maquinasvirtuales.eu/pizarra/windows/24-winrm-desde-cero.html): [`24-winrm-desde-cero-1.ps1`](windows/24-winrm-desde-cero-1.ps1) · [`24-winrm-desde-cero-2.ps1`](windows/24-winrm-desde-cero-2.ps1) · [`24-winrm-desde-cero-3.ps1`](windows/24-winrm-desde-cero-3.ps1)
 - [La impresora no imprime: cómo arreglarlo en remoto con PowerShell](https://www.maquinasvirtuales.eu/pizarra/windows/25-la-impresora-no-imprime-en-remoto.html): [`25-la-impresora-no-imprime-en-remoto.ps1`](windows/25-la-impresora-no-imprime-en-remoto.ps1)
 
 ## Licencia
