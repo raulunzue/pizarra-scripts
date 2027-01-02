@@ -47,6 +47,9 @@ Probado entre un controlador de dominio y un Windows 11 24H2 de laboratorio.
 - [Wazuh: SIEM y XDR libre para vigilar tus equipos](https://www.maquinasvirtuales.eu/pizarra/ciberseguridad/24-wazuh.html): [`24-wazuh.sh`](ciberseguridad/24-wazuh.sh)
 - [Playbooks, decoders y workflows: que el SOC no improvise](https://www.maquinasvirtuales.eu/pizarra/ciberseguridad/30-playbooks-y-workflows-del-soc.html): [`30-playbooks-y-workflows-del-soc.xml`](ciberseguridad/30-playbooks-y-workflows-del-soc.xml)
 - [Monitorizar el propio SOC: Prometheus, Alertmanager, Grafana y Loki](https://www.maquinasvirtuales.eu/pizarra/ciberseguridad/32-monitorizar-el-soc.html): [`32-monitorizar-el-soc.yml`](ciberseguridad/32-monitorizar-el-soc.yml)
+- [¿Quién tiene abierto un soporte remoto en tu red? Cázalo con PowerShell](https://www.maquinasvirtuales.eu/pizarra/ciberseguridad/39-soporte-remoto-colado.html): [`39-soporte-remoto-colado.ps1`](ciberseguridad/39-soporte-remoto-colado.ps1)
+- [Sin malware: cómo ver con Sysmon lo que hacen con las herramientas de Windows](https://www.maquinasvirtuales.eu/pizarra/ciberseguridad/42-herramientas-del-sistema.html): [`42-herramientas-del-sistema-1.xml`](ciberseguridad/42-herramientas-del-sistema-1.xml) · [`42-herramientas-del-sistema-2.xml`](ciberseguridad/42-herramientas-del-sistema-2.xml)
+- [La máquina virtual que no has instalado tú](https://www.maquinasvirtuales.eu/pizarra/ciberseguridad/43-maquinas-virtuales-ocultas.html): [`43-maquinas-virtuales-ocultas.ps1`](ciberseguridad/43-maquinas-virtuales-ocultas.ps1)
 
 ### Dispositivos
 
@@ -67,6 +70,7 @@ Probado entre un controlador de dominio y un Windows 11 24H2 de laboratorio.
 - [MikroTik sin router: instala RouterOS en Proxmox o VirtualBox](https://www.maquinasvirtuales.eu/pizarra/redes/16-mikrotik-en-proxmox.html): [`16-mikrotik-en-proxmox-1.sh`](redes/16-mikrotik-en-proxmox-1.sh) · [`16-mikrotik-en-proxmox-2.sh`](redes/16-mikrotik-en-proxmox-2.sh)
 - [Asegurar un MikroTik: los primeros 10 minutos](https://www.maquinasvirtuales.eu/pizarra/redes/17-mikrotik-asegurar-router.html): [`17-mikrotik-asegurar-router.sh`](redes/17-mikrotik-asegurar-router.sh)
 - [¿Han entrado en tu MikroTik? Qué revisar](https://www.maquinasvirtuales.eu/pizarra/redes/18-mikrotik-comprobar-intrusion.html): [`18-mikrotik-comprobar-intrusion.sh`](redes/18-mikrotik-comprobar-intrusion.sh)
+- [MikroTik: dar internet a un equipo detrás del router (NAT)](https://www.maquinasvirtuales.eu/pizarra/redes/19-mikrotik-nat.html): [`19-mikrotik-nat-1.sh`](redes/19-mikrotik-nat-1.sh) · [`19-mikrotik-nat-2.sh`](redes/19-mikrotik-nat-2.sh)
 
 ### Virtualizacion
 

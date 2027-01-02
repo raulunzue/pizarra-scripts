@@ -1,0 +1,13 @@
+<!--
+  Sin malware: cómo ver con Sysmon lo que hacen con las herramientas de Windows
+  Entrada: https://www.maquinasvirtuales.eu/pizarra/ciberseguridad/42-herramientas-del-sistema.html
+  Ejemplo didáctico: léelo y adáptalo antes de usarlo, y solo en equipos que administres.
+-->
+<Sysmon schemaversion="4.90"><EventFiltering>
+ <ProcessCreate onmatch="exclude"/>
+ <NetworkConnect onmatch="include">
+  <Image condition="end with">powershell.exe</Image>
+  <Image condition="end with">ssh.exe</Image>
+  <Image condition="end with">certutil.exe</Image>
+ </NetworkConnect>
+</EventFiltering></Sysmon>

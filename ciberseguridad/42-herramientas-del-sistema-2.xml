@@ -1,0 +1,11 @@
+<!--
+  Sin malware: cómo ver con Sysmon lo que hacen con las herramientas de Windows
+  Entrada: https://www.maquinasvirtuales.eu/pizarra/ciberseguridad/42-herramientas-del-sistema.html
+  Ejemplo didáctico: léelo y adáptalo antes de usarlo, y solo en equipos que administres.
+-->
+<ossec_config>
+  <localfile>
+    <location>Microsoft-Windows-Sysmon/Operational</location>
+    <log_format>eventchannel</log_format>
+  </localfile>
+</ossec_config>
