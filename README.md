@@ -105,6 +105,7 @@ Probado entre un controlador de dominio y un Windows 11 24H2 de laboratorio.
 - [Pregúntale a tu PC con PowerShell: número de serie, versión, discos y licencia](https://www.maquinasvirtuales.eu/pizarra/windows/22-preguntale-a-tu-pc-con-powershell.html): [`22-preguntale-a-tu-pc-con-powershell.ps1`](windows/22-preguntale-a-tu-pc-con-powershell.ps1)
 - [WinRM desde cero: administra otro PC con PowerShell y ciérralo después](https://www.maquinasvirtuales.eu/pizarra/windows/24-winrm-desde-cero.html): [`24-winrm-desde-cero-1.ps1`](windows/24-winrm-desde-cero-1.ps1) · [`24-winrm-desde-cero-2.ps1`](windows/24-winrm-desde-cero-2.ps1) · [`24-winrm-desde-cero-3.ps1`](windows/24-winrm-desde-cero-3.ps1)
 - [La impresora no imprime: cómo arreglarlo en remoto con PowerShell](https://www.maquinasvirtuales.eu/pizarra/windows/25-la-impresora-no-imprime-en-remoto.html): [`25-la-impresora-no-imprime-en-remoto.ps1`](windows/25-la-impresora-no-imprime-en-remoto.ps1)
+- [Windows 11 desatendido en Proxmox: instalar sin tocar el teclado](https://www.maquinasvirtuales.eu/pizarra/windows/26-windows-11-desatendido-en-proxmox.html): [`26-windows-11-desatendido-en-proxmox.xml`](windows/26-windows-11-desatendido-en-proxmox.xml)
 
 ## Licencia
 
