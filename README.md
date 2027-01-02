@@ -35,7 +35,7 @@ Probado entre un controlador de dominio y un Windows 11 24H2 de laboratorio.
 - [Terraform en tu infraestructura: Proxmox, Hyper-V y Docker](https://www.maquinasvirtuales.eu/pizarra/automatizacion/03-terraform-en-tu-infraestructura.html): [`03-terraform-en-tu-infraestructura.tf`](automatizacion/03-terraform-en-tu-infraestructura.tf)
 - [Ansible: inventarios y playbooks](https://www.maquinasvirtuales.eu/pizarra/automatizacion/04-ansible-inventarios-y-playbooks.html): [`04-ansible-inventarios-y-playbooks-1.yml`](automatizacion/04-ansible-inventarios-y-playbooks-1.yml) · [`04-ansible-inventarios-y-playbooks-2.yml`](automatizacion/04-ansible-inventarios-y-playbooks-2.yml)
 - [Ansible: variables, facts, condicionales y bucles](https://www.maquinasvirtuales.eu/pizarra/automatizacion/05-ansible-variables-facts-y-bucles.html): [`05-ansible-variables-facts-y-bucles.yml`](automatizacion/05-ansible-variables-facts-y-bucles.yml)
-- [Ansible: roles, handlers y Ansible Galaxy](https://www.maquinasvirtuales.eu/pizarra/automatizacion/06-ansible-roles-handlers-y-galaxy.html): [`06-ansible-roles-handlers-y-galaxy-2.yml`](automatizacion/06-ansible-roles-handlers-y-galaxy-2.yml)
+- [Ansible: roles, handlers y Ansible Galaxy](https://www.maquinasvirtuales.eu/pizarra/automatizacion/06-ansible-roles-handlers-y-galaxy.html): [`06-ansible-roles-handlers-y-galaxy-1.yml`](automatizacion/06-ansible-roles-handlers-y-galaxy-1.yml) · [`06-ansible-roles-handlers-y-galaxy-2.yml`](automatizacion/06-ansible-roles-handlers-y-galaxy-2.yml)
 - [Ansible + Terraform y CI/CD: la cadena completa](https://www.maquinasvirtuales.eu/pizarra/automatizacion/08-ansible-terraform-y-ci-cd.html): [`08-ansible-terraform-y-ci-cd.tf`](automatizacion/08-ansible-terraform-y-ci-cd.tf)
 
 ### Bases de datos

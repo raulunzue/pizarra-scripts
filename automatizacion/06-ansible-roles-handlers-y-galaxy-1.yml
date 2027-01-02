@@ -1,0 +1,18 @@
+# Ansible: roles, handlers y Ansible Galaxy
+# Entrada: https://www.maquinasvirtuales.eu/pizarra/automatizacion/06-ansible-roles-handlers-y-galaxy.html
+# Ejemplo didáctico: léelo y adáptalo antes de usarlo, y solo en equipos que administres.
+
+- hosts: web
+  become: true
+  tasks:
+    - name: Copiar configuración de Apache
+      ansible.builtin.template:
+        src: httpd.conf.j2
+        dest: /etc/httpd/conf/httpd.conf
+      notify: Reiniciar Apache  # Solo se activa si el archivo cambia
+
+  handlers:
+    - name: Reiniciar Apache
+      ansible.builtin.service:
+        name: httpd
+        state: restarted
